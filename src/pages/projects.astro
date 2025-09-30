@@ -1,0 +1,63 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyectos - Antonio Vega Foncubierta</title>
+  </head>
+  <body style="margin:0; font-family:Arial, sans-serif;">
+
+    <Header />
+
+    <main style="max-width:1000px; margin:0 auto; padding:4rem 2rem; text-align:center;">
+
+      <!-- Título con emoji -->
+      <h1 style="font-size:2.5rem; margin-bottom:3rem; display:flex; align-items:center; justify-content:center; gap:0.5rem;">
+        <span style="font-size:2.5rem;">💼</span> Proyectos
+      </h1>
+
+      <!-- Contenedor de tarjetas -->
+      <div style="display:flex; flex-wrap:wrap; gap:2rem; justify-content:center;">
+
+        <!-- DATA ANALYSIS -->
+        <a href="/projects/data-analysis" style="text-decoration:none; width:250px;">
+          <div style="padding:2rem; background:#f3f4f6; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center; transition:transform 0.2s;">
+            <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">DATA ANALYSIS</h2>
+            <p style="color:#333; line-height:1.5;">
+              Proyectos de análisis de datos, visualización y toma de decisiones basadas en información.
+            </p>
+          </div>
+        </a>
+
+        <!-- WEB SCRAPPING -->
+        <a href="/projects/web-scrapping" style="text-decoration:none; width:250px;">
+          <div style="padding:2rem; background:#f3f4f6; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center; transition:transform 0.2s;">
+            <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">WEB SCRAPPING</h2>
+            <p style="color:#333; line-height:1.5;">
+              Proyectos de extracción de información de páginas web y automatización de procesos.
+            </p>
+          </div>
+        </a>
+
+        <!-- OTROS -->
+        <a href="/projects/otros" style="text-decoration:none; width:250px;">
+          <div style="padding:2rem; background:#f3f4f6; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center; transition:transform 0.2s;">
+            <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">OTROS</h2>
+            <p style="color:#333; line-height:1.5;">
+              Proyectos variados de programación, ingeniería de software y otras iniciativas creativas.
+            </p>
+          </div>
+        </a>
+
+      </div>
+
+    </main>
+
+    <Footer />
+
+  </body>
+</html>

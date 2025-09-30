@@ -1,0 +1,118 @@
+---
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+---
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Municipios de Cádiz - Proyecto Data Analysis</title>
+  </head>
+  <body style="margin:0; font-family:Arial, sans-serif;">
+
+   <Header />
+
+<main style="max-width:1000px; margin:0 auto; padding:4rem 2rem; line-height:1.6;">
+
+  <!-- Título -->
+  <h1 style="font-size:2.2rem; margin-bottom:1rem; text-align:center;">
+    📊 Análisis Descriptivo y Exploratorio de los Municipios de la Provincia de Cádiz
+  </h1>
+
+  <!-- Subtítulo -->
+  <p style="text-align:center; font-size:1.1rem; color:#555; margin-bottom:3rem;">
+    Proyecto en Power BI que estudia indicadores socioeconómicos y demográficos de los municipios de la provincia de Cádiz.
+  </p>
+
+  <!-- Recursos -->
+  <section style="margin-top:2rem; text-align:center;">
+    <a href="/PROYECTOMUNICIPIOSCADIZ.pbix" download style="display:inline-block; background:#1d4ed8; color:white; padding:0.8rem 1.5rem; border-radius:8px; text-decoration:none; font-weight:bold; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+      📥 Descargar archivo Power BI
+    </a>
+  </section>
+
+  <!-- Imagen principal -->
+  <div style="text-align:center; margin-bottom:2rem;">
+    <img src="/proyectos/municipios-cadiz.png" alt="Dashboard Municipios Cádiz" style="max-width:100%; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1);" />
+  </div>
+
+  <!-- Descripción -->
+  <section>
+    <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">Descripción del proyecto</h2>
+    <p>
+      El proyecto tiene como objetivo realizar un <strong>análisis descriptivo y exploratorio de los municipios de la provincia de Cádiz</strong> a través de un dashboard interactivo en Power BI.
+    </p>
+    <p>
+      La aplicación consta de cinco páginas principales:
+    </p>
+    <ul style="list-style:disc; padding-left:1.5rem; color:#444;">
+      <li><strong>Análisis por municipio</strong>: permite seleccionar cualquier municipio de la provincia y visualizar de forma detallada sus características demográficas y territoriales (superficie, población total, evolución anual por sexo, crecimiento poblacional del último año y su posición relativa en rankings provinciales).</li>
+      <li><strong>Análisis por comarca (visión agregada)</strong>: mediante un selector de comarcas se muestran indicadores agregados de población y superficie, junto con gráficos comparativos de crecimiento anual y distribuciones en gráficos de sectores y líneas.</li>
+      <li><strong>Comparativa intermunicipal</strong>: compara municipios dentro de una o varias comarcas, analizando el crecimiento poblacional absoluto y relativo desde 1996 hasta 2024 mediante gráficos de barras dinámicos.</li>
+      <li><strong>Correlaciones clave</strong>: estudia la relación entre el crecimiento poblacional y tres factores socioeconómicos: estimación turística anual, densidad de población y proximidad a los grandes núcleos urbanos de la provincia (Cádiz, Jerez y Algeciras). Los gráficos de dispersión permiten identificar patrones y outliers, destacando el comportamiento singular de la ciudad de Cádiz.</li>
+      <li><strong>Conclusiones específicas</strong>: recoge los hallazgos principales, enfatizando el papel diferencial de Cádiz capital en los indicadores analizados y aportando una interpretación de las tendencias poblacionales en el contexto provincial.</li>
+    </ul>
+    <p>
+      Este proyecto refleja un uso avanzado de <strong>Power BI</strong> para combinar análisis descriptivo, comparativo y correlacional, con el fin de obtener <strong>insights relevantes para la gestión territorial, el turismo y la planificación socioeconómica</strong>.
+    </p>
+  </section>
+
+  <!-- Herramientas -->
+  <section style="margin-top:2rem;">
+    <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">Herramientas y tecnologías</h2>
+    <ul style="list-style:disc; padding-left:1.5rem; color:#444;">
+      <li>Power BI (visualización y dashboarding)</li>
+      <li>SQL (tratamiento de datos)</li>
+      <li>Excel / CSV (fuentes de datos iniciales)</li>
+    </ul>
+  </section>
+
+  <!-- Galería -->
+  <section style="margin-top:2rem;">
+    <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">Galería del dashboard</h2>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.5rem;">
+      <img src="/proyectos/municipios-cadiz-1.png" alt="Vista 1 Dashboard" style="width:100%; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);" />
+      <img src="/proyectos/municipios-cadiz-2.png" alt="Vista 2 Dashboard" style="width:100%; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);" />
+      <img src="/proyectos/municipios-cadiz-3.png" alt="Vista 3 Dashboard" style="width:100%; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);" />
+      <img src="/proyectos/municipios-cadiz-4.png" alt="Vista 4 Dashboard" style="width:100%; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);" />
+      <img src="/proyectos/municipios-cadiz-5.png" alt="Vista 5 Dashboard" style="width:100%; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);" />
+      <img src="/proyectos/municipios-cadiz-6.png" alt="Vista 6 Dashboard" style="width:100%; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);" />
+      <img src="/proyectos/municipios-cadiz-7.png" alt="Vista 7 Dashboard" style="width:100%; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);" />
+      <img src="/proyectos/municipios-cadiz-8.png" alt="Vista 8 Dashboard" style="width:100%; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);" />
+    </div>
+  </section>
+
+  <!-- Conclusiones -->
+  <section style="margin-top:2rem;">
+    <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">Conclusiones</h2>
+    <p>
+      El análisis de los municipios de la provincia de Cádiz ofrece varios <strong>insights relevantes</strong>:
+    </p>
+    <ul style="list-style:disc; padding-left:1.5rem; color:#444;">
+      <li><strong>Dinamismo desigual</strong>: los municipios muestran trayectorias muy diferenciadas, desde núcleos en crecimiento hasta áreas en despoblación, evidenciando la influencia de factores locales.</li>
+      <li><strong>El caso de Cádiz capital como outlier</strong>: la ciudad combina alta densidad, fuerte atractivo turístico y presión universitaria con un declive poblacional sostenido, derivado de la falta de suelo y la conversión del parque residencial en viviendas temporales.</li>
+      <li><strong>Migración interna hacia la periferia</strong>: municipios cercanos a la capital (Chiclana, El Puerto, Jerez, San Fernando, Puerto Real) han absorbido parte de la población expulsada, aunque su crecimiento se ha ralentizado tras 2010.</li>
+      <li><strong>Efecto de la crisis y baja natalidad</strong>: la estabilización demográfica de la última década refleja tanto la crisis inmobiliaria como las dinámicas de envejecimiento y descenso de la natalidad.</li>
+      <li><strong>Desafíos rurales</strong>: comarcas como la Sierra de Cádiz enfrentan despoblación ligada al envejecimiento y la falta de oportunidades, en contraste con el declive urbano singular de la capital.</li>
+    </ul>
+    <p>
+      En conjunto, los resultados ponen de relieve la necesidad de estrategias diferenciadas: políticas de vivienda y planificación urbana en la capital, y medidas de revitalización económica y social en las zonas rurales. Este proyecto muestra cómo el análisis de datos en <strong>Power BI</strong> puede aportar valor tanto en la interpretación de dinámicas locales como en la definición de políticas de desarrollo territorial.
+    </p>
+  </section>
+
+  <!-- Recursos -->
+  <section style="margin-top:2rem; text-align:center;">
+    <a href="/PROYECTOMUNICIPIOSCADIZ.pbix" download style="display:inline-block; background:#1d4ed8; color:white; padding:0.8rem 1.5rem; border-radius:8px; text-decoration:none; font-weight:bold; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+      📥 Descargar archivo Power BI
+    </a>
+  </section>
+
+</main>
+
+<Footer />
+
+
+
+  </body>
+</html>

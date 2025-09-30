@@ -1,0 +1,188 @@
+---
+
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+---
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyecto SQL - Análisis de Ventas Simulado</title>
+  </head>
+  <body style="margin:0; font-family:Arial, sans-serif;">
+
+   <Header />
+
+<main style="max-width:1000px; margin:0 auto; padding:4rem 2rem; line-height:1.6;">
+
+  <!-- Título -->
+
+  <h1 style="font-size:2.2rem; margin-bottom:1rem; text-align:center;">
+    📊 Proyecto SQL: Análisis de Ventas Simulado
+  </h1>
+
+  <!-- Subtítulo -->
+
+  <p style="text-align:center; font-size:1.1rem; color:#555; margin-bottom:3rem;">
+    Simulación de un dataset de clientes, productos y ventas para practicar consultas SQL básicas y avanzadas, con exportación de resultados para análisis en herramientas externas.
+  </p>
+
+  <!-- Botón de descarga del proyecto SQL en formato .zip -->
+   <!-- Recursos -->
+  <section style="margin-top:2rem; text-align:center;">
+    <a href="/proyectos/proyecto_sql.zip" 
+   download 
+   style="display:inline-block; margin-top:2rem; background:#0077cc; color:#fff; 
+          padding:0.8rem 1.5rem; border-radius:8px; font-weight:bold; 
+          text-decoration:none; transition:background 0.2s;">
+  📂 Descargar carpeta SQL (.zip)
+</a>
+  </section>
+
+
+  
+  <!-- Descripción -->
+
+  <section>
+    <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">Descripción del proyecto</h2>
+    <p>
+      Este proyecto tiene como objetivo simular un dataset de <strong>ventas, clientes y productos</strong> para realizar consultas SQL que van desde <strong>KPIs básicos</strong> hasta análisis avanzados como <em>ranking de clientes</em>, <em>ventas acumuladas</em> y <em>cohort analysis</em>.
+    </p>
+    <p>
+      Se trabajó con tres tablas principales, las cuales creé de manera aleatoria usando Inteligencia Artificial:
+    </p>
+    <ul style="list-style:disc; padding-left:1.5rem; color:#444;">
+      <li><strong>Clientes</strong>: datos personales y categoría del cliente (Regular / Premium).</li>
+      <li><strong>Productos</strong>: categorías y precios bases.</li>
+      <li><strong>Ventas</strong>: transacciones con fecha, región, cantidad y precio unitario (incluyendo descuentos).</li>
+    </ul>
+    <p>
+      A partir de este dataset se construyeron queries para obtener métricas clave como <strong>ventas por región y mes, productos más vendidos, clientes más valiosos y margen medio</strong>.
+    </p>
+  </section>
+
+  <!-- Scripts -->
+
+  <section style="margin-top:2rem;">
+    <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">Estructura del proyecto</h2>
+    <ul style="list-style:disc; padding-left:1.5rem; color:#444;">
+      <li><code>01-crear_tablas.sql</code>: definición de las tablas principales.</li>
+      <li><code>02-insertar_datos.sql</code>: inserción de clientes, productos y ventas (120 simulaciones).</li>
+      <li><code>03-queries_basicas.sql</code>: KPIs básicos como ingresos y top productos/clientes.</li>
+      <li><code>04-queries_avanzadas.sql</code>: análisis avanzados (ranking, cohortes, top productos por región).</li>
+    </ul>
+  </section>
+
+ <!-- Exportación -->
+
+<section style="margin-top:2rem;">
+  <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">Exportación de resultados</h2>
+  <p>
+    Los resultados de varias queries se exportaron a <strong>CSV</strong> dentro de la carpeta <code>/reports/</code>, permitiendo analizarlos en herramientas como Excel, Power BI o Tableau.
+  </p>
+  <p><em>Ejemplo:</em> el archivo <code>temp_ranking_clientes.csv</code> contiene el gasto total de cada cliente y su posición en el ranking.</p>
+  <p>
+    A partir de estos CSV, he creado un dashboard en <strong> Power BI</strong> que permite visualizar métricas clave de ventas, clientes y productos de manera interactiva.
+  </p>
+  
+  <!-- Botón para ir al proyecto Power BI -->
+  <section style="margin-top:1.5rem; text-align:center;">
+    <a href="/projects/data-analysis/proyecto-sql-powerbi" style="display:inline-block; background:#f97316; color:white; padding:0.8rem 1.5rem; border-radius:8px; text-decoration:none; font-weight:bold; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+      📊 Ver Dashboard en Power BI
+    </a>
+  </section>
+</section>
+
+
+  <!-- Herramientas -->
+
+  <section style="margin-top:2rem;">
+    <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">Herramientas y tecnologías</h2>
+    <ul style="list-style:disc; padding-left:1.5rem; color:#444;">
+      <li>SQLite / DB Browser for SQLite</li>
+      <li>SQL (consultas básicas y avanzadas)</li>
+      <li>CSV (exportación de resultados)</li>
+      <li>Power BI / Tableau (visualización complementaria)</li>
+    </ul>
+  </section>
+
+    <!-- Galería -->
+
+  <section style="margin-top:2rem;">
+  <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8; text-align:center;">Galería del análisis</h2>
+  <div style="display:flex; flex-direction:column; gap:2rem; align-items:center;">
+
+    <!-- Query básica -->
+    <figure style="margin:0; width:90%; max-width:800px; border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+      <img src="/proyectos/sql-ventas-query-basica.png" alt="Ejemplo query de ingresos totales" style="width:100%; display:block;" />
+      <figcaption style="padding:0.75rem 1rem; text-align:center; background:#f9f9f9; font-size:1.05rem; font-weight:500; color:#333; margin:0;">
+        Query básica: ingresos totales
+      </figcaption>
+    </figure>
+
+    <!-- Query avanzada: ranking -->
+    <figure style="margin:0; width:90%; max-width:800px; border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+      <img src="/proyectos/sql-ventas-ranking-clientes.png" alt="Query ranking de clientes por gasto" style="width:100%; display:block;" />
+      <figcaption style="padding:0.75rem 1rem; text-align:center; background:#f9f9f9; font-size:1.05rem; font-weight:500; color:#333; margin:0;">
+        Ranking de clientes por gasto
+      </figcaption>
+    </figure>
+
+    <!-- Ventas acumuladas -->
+    <figure style="margin:0; width:90%; max-width:800px; border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+      <img src="/proyectos/sql-ventas-acumuladas.png" alt="Query de ventas acumuladas por mes" style="width:100%; display:block;" />
+      <figcaption style="padding:0.75rem 1rem; text-align:center; background:#f9f9f9; font-size:1.05rem; font-weight:500; color:#333; margin:0;">
+        Ventas acumuladas por mes
+      </figcaption>
+    </figure>
+
+    <!-- Cohorte de clientes -->
+    <figure style="margin:0; width:90%; max-width:800px; border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+      <img src="/proyectos/sql-ventas-cohorte.png" alt="Cohorte de clientes según primera compra" style="width:100%; display:block;" />
+      <figcaption style="padding:0.75rem 1rem; text-align:center; background:#f9f9f9; font-size:1.05rem; font-weight:500; color:#333; margin:0;">
+        Cohorte de clientes según primera compra
+      </figcaption>
+    </figure>
+
+    <!-- Exportación CSV -->
+    <figure style="margin:0; width:90%; max-width:800px; border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+      <img src="/proyectos/sql-ventas-csv.png" alt="Exportación de resultados a CSV" style="width:100%; display:block;" />
+      <figcaption style="padding:0.75rem 1rem; text-align:center; background:#f9f9f9; font-size:1.05rem; font-weight:500; color:#333; margin:0;">
+        Exportación de resultados a CSV
+      </figcaption>
+    </figure>
+
+    <!-- Esquema de tablas -->
+    <figure style="margin:0; width:90%; max-width:800px; border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+      <img src="/proyectos/sql-ventas-esquema.png" alt="Esquema de tablas clientes, productos y ventas" style="width:100%; display:block;" />
+      <figcaption style="padding:0.75rem 1rem; text-align:center; background:#f9f9f9; font-size:1.05rem; font-weight:500; color:#333; margin:0;">
+        Esquema de la carpeta del proyecto
+      </figcaption>
+    </figure>
+
+  </div>
+</section>
+
+
+
+
+
+  <!-- Conclusiones -->
+
+  <section style="margin-top:2rem;">
+    <h2 style="font-size:1.5rem; margin-bottom:1rem; color:#1d4ed8;">Conclusiones</h2>
+    <p>
+      Este proyecto permitió practicar de forma integral con <strong>SQL</strong> desde la creación de tablas y generación de datos, hasta consultas complejas y análisis de clientes y productos. 
+    </p>
+    <p>
+      La exportación de resultados en CSV ofrece la posibilidad de integrarlos en herramientas de visualización y crear dashboards profesionales que reflejen las <strong>dinámicas de ventas, retención de clientes y ranking de productos</strong>.
+    </p>
+  </section>
+
+</main>
+
+<Footer />
+
+  </body>
+</html>

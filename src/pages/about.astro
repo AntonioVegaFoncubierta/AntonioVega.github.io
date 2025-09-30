@@ -1,0 +1,65 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Antonio Vega Foncubierta</title>
+  </head>
+  <body style="margin:0; font-family:Arial, sans-serif;">
+
+    <Header />
+
+    <main style="max-width:900px; margin:0 auto; padding:4rem 2rem;">
+
+      <!-- Sección Sobre mí con foto a la izquierda -->
+      <section style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start;">
+
+        <!-- Foto -->
+        <img 
+          src="/fotoantonio.jpg" 
+          alt="Foto de Antonio Vega Foncubierta" 
+          style="width:200px; height:200px; object-fit:cover; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.15); transition:transform 0.2s;" 
+          onmouseover="this.style.transform='scale(1.05)';" 
+          onmouseout="this.style.transform='scale(1)';"
+        />
+
+        <!-- Texto Sobre mí -->
+        <div style="flex:1; min-width:250px;">
+
+          <h2 style="font-size:2rem; font-weight:bold; margin-bottom:1rem;">Sobre mí</h2>
+
+          <p style="margin-bottom:1rem;">
+            Mi nombre es Antonio Vega Foncubierta, soy de San Fernando (Cádiz) y estoy graduado en Matemáticas por la Universidad de Cádiz, con especialización en programación y análisis de datos. Apasionado por combinar el pensamiento lógico y abstracto de las matemáticas con la tecnología, estoy trabajando actualmente en proyectos de análisis de datos.
+          </p>
+
+          <p style="margin-bottom:1rem;">
+            Me considero curioso, autodidacta y adaptable. Disfruto enfrentándome a nuevos retos y aprendiendo de ellos, explorando herramientas como Python, programa que manejo y del cual realicé un curso el año pasado o R, más orientado a la estadística. Actualmente, me encuentro formándome en la realización procesos ETL con SQL o PowerQuery, y en la representación de dashboards en Power BI. Poseo experiencia en el trabajo en equipo y en el desarrollo de competencias ténicas, aptitudes que conseguí en mi período de prácticas en Navantia S.A.
+          </p>
+
+          <p style="margin-bottom:1rem;">
+            Busco crecer en proyectos que combinen rigor, creatividad y utilidad práctica. Creo que el aprendizaje constante es la mejor inversión y aspiro a aportar valor en equipos dinámicos, uniendo mis competencias analíticas con entusiasmo por aprender lo que haga falta, así sea de cero, y por dar lo mejor de mí.
+          </p>
+
+          <p style="margin-bottom:1rem;">
+            En los enlaces del apartado Recursos se encuentra mi Curriculum Vitae, donde se puede profundizar más en mi formación, experiencia y aptitudes.
+          </p>
+
+          <h3 style="font-size:1.5rem; font-weight-semibold; margin-top:2rem; margin-bottom:0.5rem;">Recursos</h3>
+          <ul style="list-style:disc inside; padding-left:0; margin:0; line-height:1.8;">
+            <li>📄 <a href="/CV.pdf" style="color:#1d4ed8; text-decoration:underline;" target="_blank">Descargar CV</a></li>
+            <li>🔗 <a href="https://www.linkedin.com/in/antonio-vega-foncubierta-449a062a1" style="color:#1d4ed8; text-decoration:underline;" target="_blank">LinkedIn</a></li>
+          </ul>
+
+        </div>
+      </section>
+
+    </main>
+
+    <Footer />
+
+  </body>
+</html>
